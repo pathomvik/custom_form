@@ -1,0 +1,5 @@
+pandas
+openpyxl
+pdfkit
+requests
+Pillow
